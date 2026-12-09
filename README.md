@@ -1,10 +1,18 @@
-# Benchmark Test Suites for TrainTicket：A Benchmark Microservice System
+# TrainTicket Benchmark Test Suites
 
-This project provides a benchmark test suite for component and integration testing for the open-source microservice System [TrainTicket](https://github.com/FudanSELab/train-ticket)
+Official test suites and replication package for the IEEE SOSE 2025 paper **"Benchmarking Component and Integration Testing in Microservices: Test Suites and Fault Analysis on TrainTicket"** by Lena Gregor, Marcel Skalski, and Alexander Pretschner (TUM I4).
 
-## Supplementary Material
+> [!NOTE]
+> * **Published Paper:** [IEEE Xplore (DOI: 10.1109/SOSE67019.2025.00009)](https://ieeexplore.ieee.org/abstract/document/11126132)
+> * **Open-Access Preprint:** [Read the full paper on mediaTUM](https://mediatum.ub.tum.de/doc/1796223)
+> * **Archival Snapshot:** [Zenodo (DOI: 10.5281/zenodo.15646869)](https://zenodo.org/records/15646869)
+> * **Base System:** Forked from [FudanSELab/train-ticket](https://github.com/FudanSELab/train-ticket) (v0.0.4)
 
-Supplementary materials, such as a listing of all mentions of issues within the system, can be found in the [Wiki](https://gitlab.lrz.de/marcel_skalski/train-ticket/-/wikis/home).
+## Overview
+
+This repository provides a comprehensive benchmark suite consisting of **1,365 component tests** (across 37 services) and **210 integration tests** (across 19 services) for the open-source microservice system **TrainTicket**. Implemented in Java using **JUnit 5**, **Testcontainers**, **WireMock**, and **Mockito**, the suites evaluate microservice testing strategies and uncover **51 real-world faults** across 27 fault types.
+
+Supplementary materials, including a complete list of documented system issues and fault classifications, are available in the [Repo Wiki](https://github.com/tum-i4/train-ticket-with-test-suites/wiki).
 
 ## General
 
@@ -65,7 +73,17 @@ Once the application starts, you can visit the Train Ticket web page at [http://
 In order to know how to use the application, you can refer
 to [the User Guide](https://github.com/FudanSELab/train-ticket/wiki/User-Guide).
 
-## Paper Reference
-Lena Gregor, Marcel Skalski, Alexander Pretschner. <br>
-**Benchmarking Component and Integration Testing in Microservices: Test Suites and Fault Analysis on TrainTicket** <br>
-IEEE International Congress On Intelligent And Service-Oriented Systems Engineering (CISOSE 2025)
+## Citation
+
+If you use these test suites or our fault analysis in your research, please cite our paper:
+
+```bibtex
+@inproceedings{gregor2025benchmarking,
+  author    = {Gregor, Lena and Skalski, Marcel and Pretschner, Alexander},
+  title     = {Benchmarking Component and Integration Testing in Microservices: Test Suites and Fault Analysis on TrainTicket},
+  booktitle = {2025 IEEE International Conference on Service-Oriented System Engineering (SOSE)},
+  year      = {2025},
+  doi       = {10.1109/SOSE67019.2025.00009}
+}
+```
+
